@@ -1,0 +1,1 @@
+Here are some email templates for managing communication with submitters.

@@ -15,3 +15,14 @@ If you build websites, you inevitably run into problems. Maybe there’s no way 
 > If you could wave a magic wand and address a limitation of the web platform or DevTools, what would it be? Share your idea with @webwewantfyi and you could get the chance to pitch your problem to our panel of judges and the audience at **EVENT_HASHTAG**. https://webwewant.fyi/#submit
 
 > Have you ever come up against a limitation of the web platform or DevTools that you think browser makers should go solve? Submit them to @webwewantfyi for a chance to share them on stage at **EVENT_HASHTAG** (and maybe even win some prizes). https://webwewant.fyi/#submit
+
+---
+
+## Event logos
+
+Please use the one of the following logos in your event-related promotions:
+
+* [Square logo](https://raw.githubusercontent.com/WebWeWant/webwewant.fyi/master/static/img/icon.svg):<br>
+![](https://raw.githubusercontent.com/WebWeWant/webwewant.fyi/master/static/img/icon.svg)
+* [Logotype](https://raw.githubusercontent.com/WebWeWant/webwewant.fyi/master/_includes/assets/svg/logo.svg):<br>
+![](https://raw.githubusercontent.com/WebWeWant/webwewant.fyi/master/static/img/logo.svg)

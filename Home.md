@@ -7,3 +7,4 @@ If you’re contributing to this project, here are some resources for doing thin
 ## Running Events
 
 * [Marketing](./Event-Marketing)
+* [Logistics](./Event-Logistics)

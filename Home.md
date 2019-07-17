@@ -6,4 +6,4 @@ If you’re contributing to this project, here are some resources for doing thin
 
 ## Running Events
 
-* [Event Marketing](./Event-Marketing)
+* [Marketing](./Event-Marketing)

@@ -1,7 +1,7 @@
-## Site Engagement
+## Managing This Site
 
 * [Email Templates](./Email-Templates)
 
-## Event Management
+## Running Events
 
-* [Event Marketing](./Event-Marketing)
+* [Marketing](./Event-Marketing)

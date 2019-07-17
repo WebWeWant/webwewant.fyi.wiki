@@ -1,9 +1,9 @@
 If you’re contributing to this project, here are some resources for doing things like running events, responding to inquiries and “want” submissions, etc.
 
-## Site Engagement
+## Managing This Site
 
 * [Email Templates](./Email-Templates)
 
-## Event Management
+## Running Events
 
 * [Event Marketing](./Event-Marketing)

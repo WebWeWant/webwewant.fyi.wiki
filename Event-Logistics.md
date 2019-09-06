@@ -16,7 +16,39 @@ At the end of the session, the judges will confer and pick their top "want" from
 
 ## Agenda
 
-1. 05:00 Emcee welcomes the audience and the judges; introduce the judging panel; introduce format & expectations
-2. 10:00 each - Pitches - 05:00 for pitch; 05:00 for judge discussion
-3. 03:00 Judging - judges confer & audience votes
-4. 02:00 Thank you to judges, presenters, audience & call to action to submit
+05:00 Emcee welcomes the audience and the judges; introduce the judging panel; introduce format & expectations<br>
+~10:00 each - Pitches - 05:00 for pitch; up to 05:00 for judge discussion<br>
+03:00 Judging - judges confer & audience votes<br>
+02:00 Thank you to judges, presenters, audience & call to action to submit<br>
+
+This means that, for a 60 minute session, we recommend no more than 5 pitches; For a 45 minute session, no more than 4.
+
+## Sample scripts
+
+### Introduction
+
+Hi there and welcome to the Web We Want. I’m your host **YOUR NAME HERE** and this session is a bit different than what you’re probably used to in that we’re using it as an opportunity to learn from you. We want to know what features you believe are missing from the web platform, developer tooling, and browsers in general. The Web We Want has been collecting "wants" from the community and today we’ve invited **NUMBER OF PITCHES** folks to pitch us on why we should solve the problems or address the deficiencies they’ve presented. But before we get to that, I want to give you a brief overview of how this session will run.
+
+First off, I’m joined here on stage by an incredible judging panel today. **INTRO EACH JUDGE** After each of our pitches today, they’ll provide some feedback. They might also ask some follow-up questions.
+
+Once we’ve heard all of the pitches, our judging panel will confer and pick the "want" they’d most like to see addressed. And, while they’re discussing, you’ll be given a chance to rank the pitches as well. Once the judging is complete, we’ll announce the winning pitches from the judges and from the community and they’ll win a prize. **MENTION THE PRIZES** One quick point of clarification: the same pitch cannot win both prizes; if the judges and the community pick the same "want," the winning pitch from the community will be their second favorite.
+
+Ok, let’s get started…
+
+### Judging
+
+Ok, so we’ve heard all of the pitches and now we’re going to take three minutes to pick our favorites. On the screen now are all brief summaries of each of the pitches you heard and a QR code you can scan to visit the PollJunkie voting app. While you’re voting, our judges will confer as well and pick their favorite. (to the folks that pitched) Good luck! I’ll start the clock now.
+
+### Winners & Thank you
+
+Ok folks, the votes are in. Judges, what was your top pitch?
+
+[Judges respond]
+
+Awesome! Congrats to **PITCHER’S NAME**!
+
+And the community choice prize goes to **WANT NAME**. Congrats to you **PITCHER’S NAME** for that! Our winners can see **POINT OF CONTACT** after this wraps to claim their prizes.
+
+Well that’s it for this edition of the Web We Want. Let’s thank our expert judges, our amazing presenters, and last but not least thank you to all of you who participated and voted in this session.  Please consider submitting your own wants to webwewant.fyi.
+
+Thank you!

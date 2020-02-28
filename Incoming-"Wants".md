@@ -1,0 +1,32 @@
+## How do we get "wants"?
+
+Wants generally come in from [the submission form on webwewant.fyi](https://webwewant.fyi/#submit). This is a Netlify form that triggers:
+
+1. An email to Aaron (could be updated to a distribution list if we think it’d be valuable);
+2. A new row being added to the  spreadsheet (which contains PII like email addresses, which is why it is not publicly shared);
+3. A new issue being created in this repository with the "want" page’s draft content as markdown in the issue text.
+
+## Evaluating incoming "wants"
+
+As each new want (submitted after 27 Feb 2020) is [an issue](https://github.com/WebWeWant/webwewant.fyi/issues?q=is%3Aopen+is%3Aissue+label%3Awant), we can discuss it in that issue thread. If there are no objections, one of us can volunteer to add it to the site. If we need to discuss more, we can do that in the thread. If we want more information, we will need to follow up with the submitter. If we need to reject it, we should also let them know.
+
+## Adding a new "want" to the site
+
+1. Copy the contents of the Issue body as raw markdown (click the "Edit" button to access that).
+2. [Create a new file in the `wants` folder](https://github.com/WebWeWant/webwewant.fyi/new/master/wants).
+3. Paste in the Issue body.
+4. Name the file using the `number` key in the front matter as the file name and "md" as the extension (e.g., `5e59460efa695ea9f7750152.md`).
+5. Look for the want in the spreadsheet to determine if the submitter wants their name public. If they do, paste their name into the `submitter` key in the front matter. If they do not want their name public, use their initials (e.g., "A. G." for "Aaron Gustafson")
+6. Add tags to the "want". All tags are lower case and hyphenated. You can see a complete list of tags in use on the [Dashboard](https://webwewant.fyi/dashboard). If you have questions, you can look at existing wants.
+7. Make whatever edits are necessary for grammar, clarity, etc.
+8. Commit the file directly to the `master` branch. Use the title "Closes Issue #" plus the issue number so it’s trackable. The site will rebuild and publish the file automatically at `http://webwewant.fyi/wants/{NUMBER}`.
+9. Get the submitter’s email from the submissions spreadsheet and send them a message—using [the template provided](https://github.com/WebWeWant/webwewant.fyi/wiki/Email-Templates#bad-fits)—letting them know it’s up and asking for them to take a look at it to see if they have any further changes.
+10. If they follow up with changes, feel free to make them or bring them back to the issue thread for discussion.
+
+## Requesting more information about a "want"
+
+Some submissions are ambiguous or contain a slew of ideas. In either case, it may make sense to follow up with the submitter. You can grab their email from the spreadsheet and use [the provided email template](https://github.com/WebWeWant/webwewant.fyi/wiki/Email-Templates#need-more-detail) to contact them for more details.
+
+## Rejecting a "want"
+
+Some submissions are not actionable or may not be relevant to the web platform or browsers in general. Or they may be a request for something that already exists. In either case, it’s good to follow up with the submitter to let them know. You can get their email address from the spreadsheet and use [the provided email template](https://github.com/WebWeWant/webwewant.fyi/wiki/Email-Templates#bad-fit) to connect with them.

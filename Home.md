@@ -2,6 +2,7 @@ If you’re contributing to this project, here are some resources for doing thin
 
 ## Managing This Site
 
+* [Incomgin "Wants"](./Incoming-%22Wants%22)
 * [Email Templates](./Email-Templates)
 
 ## Running Events

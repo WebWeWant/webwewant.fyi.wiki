@@ -20,11 +20,12 @@ As each new Want (submitted after 27 Feb 2020) [comes in as a GitHub Issue](http
 6. Put the `discussion` link in the front matter. The URL will be nearly the same as the issue URL, just replace "issues" with "discussions". (See [Creating a Discussion Thread](#creating-a-discussion-thread), below)
 7. Add tags to the Want. All tags are lower case and hyphenated. You can see a complete list of tags in use on the [Dashboard](https://webwewant.fyi/dashboard). If you have questions, you can look at existing wants.
 8. Make whatever edits are necessary for grammar, clarity, etc.
-9. Add any related links to the front matter. You can see [this Want as an example](https://raw.githubusercontent.com/WebWeWant/webwewant.fyi/main/wants/106.md).
-10. Commit the file directly to the `main` branch. Use the title "Posting want #" plus the Issue number so it’s trackable. The site will rebuild and publish the file automatically at `http://webwewant.fyi/wants/{NUMBER}`.
-11. Get the submitter’s email from the submissions spreadsheet and send them a message—using [the template provided](https://github.com/WebWeWant/webwewant.fyi/wiki/Email-Templates#bad-fits)—letting them know it’s up and asking for them to take a look at it to see if they have any further changes.
-12. If they follow up with changes, feel free to make them.
-13. Convert the Issue to a Discussion (see below).
+9. Adjust the `status`.
+10. Add any related links to the front matter. You can see [this Want as an example](https://raw.githubusercontent.com/WebWeWant/webwewant.fyi/main/wants/106.md).
+11. Commit the file directly to the `main` branch. Use the title "Posting want #" plus the Issue number so it’s trackable. The site will rebuild and publish the file automatically at `http://webwewant.fyi/wants/{NUMBER}`.
+12. Get the submitter’s email from the submissions spreadsheet and send them a message—using [the template provided](https://github.com/WebWeWant/webwewant.fyi/wiki/Email-Templates#bad-fits)—letting them know it’s up and asking for them to take a look at it to see if they have any further changes.
+13. If they follow up with changes, feel free to make them.
+14. Convert the Issue to a Discussion (see below).
 
 ## Creating a Discussion Thread
 

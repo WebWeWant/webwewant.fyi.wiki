@@ -15,7 +15,7 @@ As each new Want (submitted after 27 Feb 2020) [comes in as a GitHub Issue](http
 1. Get the content. Copy the contents of the Issue body as raw Markdown (click the "Edit" button to access that).
 2. [Create a new file in the `wants` folder](https://github.com/WebWeWant/webwewant.fyi/new/main/wants).
 3. Paste in the Issue body.
-4. Name the file using the `number` key in the front matter as the file name and "md" as the extension (e.g., `5e59460efa695ea9f7750152.md`).
+4. Name the file using the `number` key in the front matter as the file name and "md" as the extension (e.g., `5e59460efa695ea9f7750152.md`). If the want came in without a `number` you can [use this GUID generator to create one](https://guidgenerator.com/online-guid-generator.aspx) (just be sure to turn off hyphens).
 5. Put the `discussion` link in the front matter. The URL will be nearly the same as the issue URL, just replace "issues" with "discussions". (See [Creating a Discussion Thread](#creating-a-discussion-thread), below)
 6. Add tags to the Want. All tags are lower case and hyphenated. You can see a complete list of tags in use on the [Dashboard](https://webwewant.fyi/dashboard). If you have questions, you can look at existing wants.
 7. Make whatever edits are necessary for grammar, clarity, etc.
